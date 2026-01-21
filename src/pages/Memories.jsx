@@ -14,6 +14,10 @@ const Memories = ({ isIOS }) => {
         transition={{ duration: 0.5 }}
         className="max-w-5xl w-full text-center"
       >
+        <h1 className="text-4xl font-bold text-pink-600 mb-8">
+          Your best smile
+        </h1>
+
         <motion.div whileHover={{ scale: isIOS ? 1 : 1.02 }} className="mb-8">
           <img
             src={fotoKenangan}
@@ -30,20 +34,15 @@ const Memories = ({ isIOS }) => {
           className="bg-white bg-opacity-90 backdrop-blur-sm p-6 rounded-xl shadow-lg mb-8 border border-pink-100"
         >
           <h2 className="text-2xl font-semibold text-rose-600 mb-4">
-            Permintaan maaf ku dihari ulang tahunmu
+            💌 Maaf yaa, Mas... 🤍
           </h2>
 
           <div className="text-left text-pink-800 space-y-4 leading-relaxed">
             <p>
-              ndahh
-              <br />
-              aku minta maaf
-              <br />
-              mungkin jika saat sama aku kamu ga bahagia,kamu ga ngerasa
-              tenang,kamu ga ngerasa dimengerti,aku minta maaf,aku minta maaf
-              atas ketidakmampuan aku buat pahami diri kamu,tapi percayalah
-              selama sama kamu aku sebisa mungkin menjadi lelaki yg berniat
-              untuk selalu bahagiain kamu,sekali lagi aku minta maaf.
+              Maaf kalau sejauh ini adek belum bisa ngertiin mas, dan mungkin
+              ada kesalahan-kesalahan adek yang pernah bikin mas sakit hati.
+              Maaf kalau adek selalu bikin mas bingung, kecewa, atau salah paham
+              🥹😭
             </p>
 
             <motion.p
@@ -51,14 +50,12 @@ const Memories = ({ isIOS }) => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.6 }}
             >
-              Asal kamu tau,hari itu dimana aku berkata ingin break up sama
-              kamu,aku ngerasa hancur,hancur sehancur hancurnya,aku ngerasa ini
-              semua mimpi ☺✨,bahkan saat aku ketik tulisan ini juga aku ga
-              percaya bahwa hari ini benar2 ada,aku sadar aku gabisa tanpa
-              kamu,aku cinta sama kamu,aku terlanjur berkata demikian,ingin
-              sekali rasanya hati ini beristirahat,tapi aku tidak mampu,karena
-              aku terlanjur menaruh seluruh rasa sayang dan cintaku sama kamu
-              ndahh,aku gila.
+              Mas, maaciww yakk udah sabarrrrrr banget ngadepin moodnya adek
+              selama ini 😚 Dan yang paling aku syukuri dalam fase ku saat ini
+              adalah aku bisa menemukan sosok kakak dan sahabat dalam diri mas
+              (partner juga boleh. Candaaa 🤣). Selama bareng mas, adek selalu
+              punya pengalaman baru yang belum pernah adek dapatkan sebelumnya
+              😍💘
             </motion.p>
 
             <motion.p
@@ -66,12 +63,8 @@ const Memories = ({ isIOS }) => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 1.2 }}
             >
-              namun sekarang,nasi sudah menjadi tempe,tidak ada lagi senyum
-              indahmu disana tidak ada lagi pelukan hangat yang kamu kasih buat
-              aku,tapi aku senang atas bertambahnya usia kamu,semoga kamu selalu
-              bahagia meski tak bersamaku,bila nanti tak kan kembali,kenang lah
-              aku sepanjang hidupmu,aku akan selalu menanti kamu kembali mungkin
-              dengan versi diri kamu yg berbeda dan aku juga pastinya.
+              Apapun yang terjadi kedepannya, tetap jadi mas yang seperti ini
+              yaa🤗
             </motion.p>
 
             <motion.p
@@ -79,7 +72,20 @@ const Memories = ({ isIOS }) => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 1.8 }}
             >
-              I LOVE YOU SO MUCH 🤍
+              Tapi inget, setiap adek ngomel, itu semata-mata hanya untuk
+              kesehatannya mas. Karena mas harus hidup lebih lama lagi. Aku
+              yakin, mas dibutuhin banyak orang. SOOOOO, PLEASE! BE HEALTHY!!!!
+              😡😭 HEHEHE 🤪✌🏻
+            </motion.p>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 2.4 }}
+            >
+              Barakallah fii umrik🎂🎈🎉
+              <br />
+              Selamat bertambah umur ya mas 🤗
             </motion.p>
           </div>
         </motion.div>

@@ -21,7 +21,7 @@ const HomePage = ({ isIOS }) => {
         >
           <p className="text-lg text-pink-600 pt-4">Untuk yang tersayang</p>
           <h1 className="text-4xl font-extrabold bg-gradient-to-r from-pink-600 via-pink-400 to-purple-500 text-transparent bg-clip-text drop-shadow-md">
-            Endah
+            Mas Ricky
           </h1>
         </motion.div>
 
@@ -60,15 +60,16 @@ const HomePage = ({ isIOS }) => {
           <h2 className="text-3xl font-bold text-pink-600">
             Selamat Ulang Tahun Sayang!
           </h2>
-          <p className="text-xl text-pink-600">🎉 13 januari 2026 🎉</p>
+          <p className="text-xl text-pink-600">🎉 18 Februari 2026 🎉</p>
 
           <div className="mt-8 p-4 bg-white/80 backdrop-blur-sm rounded-lg max-w-md mx-auto border border-pink-200">
             <p className="text-pink-800 italic">
-              "Untuk pacarku yang tercinta, di hari spesialmu ini aku ingin
-              mengucapkan... Terima kasih telah menjadi cahaya dalam hidupku.
-              Setiap detik bersamamu adalah anugerah."
+              "Selamat Ulang Tahun Mas" For the one of lovely person who always
+              make some happiness in my world. Today is yours. So, you have to
+              be happy as long as you always create amazing moment for all the
+              people around you to laugh. Barakallah fii umrik cakeppp 🤍
             </p>
-            <p className="mt-4 text-right text-pink-600 font-medium">- Ucokk</p>
+            <p className="mt-4 text-right text-pink-600 font-medium">- Viskya Faradhis </p>
           </div>
         </motion.div>
 
