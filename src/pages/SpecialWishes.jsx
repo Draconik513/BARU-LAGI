@@ -66,7 +66,7 @@ Maaf kalo adek sayang mas. Rasa sayang sebagai sahabat, teman tengkar, teman die
             className="relative overflow-hidden bg-pink-500 text-white px-6 py-3 rounded-full shadow-lg"
           >
             <span className="button-text">
-              {showHeart ? "Sembunyikan Cintaku" : "Lihat Cintaku"}
+              {showHeart ? "Sembunyikan" : "Coba di Klik ya"}
             </span>
           </motion.button>
         </div>

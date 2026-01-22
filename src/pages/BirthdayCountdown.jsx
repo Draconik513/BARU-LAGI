@@ -114,6 +114,14 @@ const BirthdayCountdown = ({ isIOS }) => {
             Just wishing this day is always make you smile and happy all the
             time 🥰
           </p>
+          <div className="mt-4 p-4 bg-pink-50 rounded-lg border border-pink-200">
+            <p className="text-sm text-pink-700 font-medium">
+              ✨ Semua halaman spesial akan terbuka pada tanggal 18 Februari 2026
+            </p>
+            <p className="text-xs text-pink-600 mt-1">
+              Kejutan indah menunggu di hari ulang tahunmu! 🎉
+            </p>
+          </div>
         </div>
 
         <p className="mt-6 text-lg text-pink-500 italic text-center">

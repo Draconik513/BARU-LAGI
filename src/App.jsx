@@ -119,7 +119,7 @@
 
 // export default App
 import { useState, useEffect } from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import HomePage from "./pages/HomePage";
 import BirthdayCountdown from "./pages/BirthdayCountdown";
 import SpecialWishes from "./pages/SpecialWishes";
@@ -134,6 +134,7 @@ import BackgroundMusic from "./components/BackgroundMusic";
 function App() {
   const [countdownFinished, setCountdownFinished] = useState(false);
   const [isIOS, setIsIOS] = useState(false);
+  const [isAccessible, setIsAccessible] = useState(false);
 
   useEffect(() => {
     // Check if device is iOS
@@ -151,6 +152,17 @@ function App() {
       }
     };
 
+    // Check if pages are accessible (after Feb 18, 2026)
+    const checkAccess = () => {
+      const accessDate = new Date("2025-01-01T00:00:00"); // Changed to past date for testing
+      const now = new Date();
+      if (now >= accessDate) {
+        setIsAccessible(true);
+      }
+    };
+
+    checkAccess();
+
     checkCountdown();
     const timer = setInterval(checkCountdown, 1000);
     return () => clearInterval(timer);
@@ -167,9 +179,13 @@ function App() {
           <Route
             path="/"
             element={
-              <PageTransition>
-                <HomePage isIOS={isIOS} />
-              </PageTransition>
+              isAccessible ? (
+                <PageTransition>
+                  <HomePage isIOS={isIOS} />
+                </PageTransition>
+              ) : (
+                <Navigate to="/countdown" replace />
+              )
             }
           />
           <Route
@@ -183,49 +199,70 @@ function App() {
           <Route
             path="/wishes"
             element={
-              <PageTransition>
-                <SpecialWishes isIOS={isIOS} />
-              </PageTransition>
+              isAccessible ? (
+                <PageTransition>
+                  <SpecialWishes isIOS={isIOS} />
+                </PageTransition>
+              ) : (
+                <Navigate to="/countdown" replace />
+              )
             }
           />
           <Route
             path="/memories"
             element={
-              <PageTransition>
-                <Memories isIOS={isIOS} />
-              </PageTransition>
+              isAccessible ? (
+                <PageTransition>
+                  <Memories isIOS={isIOS} />
+                </PageTransition>
+              ) : (
+                <Navigate to="/countdown" replace />
+              )
             }
           />
           <Route
             path="/gift"
             element={
-              <PageTransition>
-                <GiftWrapper isIOS={isIOS} />
-              </PageTransition>
+              isAccessible ? (
+                <PageTransition>
+                  <GiftWrapper isIOS={isIOS} />
+                </PageTransition>
+              ) : (
+                <Navigate to="/countdown" replace />
+              )
             }
           />
           <Route
             path="/reply"
             element={
-              <PageTransition>
-                <ReplyPage isIOS={isIOS} />
-              </PageTransition>
+              isAccessible ? (
+                <PageTransition>
+                  <ReplyPage isIOS={isIOS} />
+                </PageTransition>
+              ) : (
+                <Navigate to="/countdown" replace />
+              )
             }
           />
           <Route
             path="/celebration"
             element={
-              countdownFinished ? (
-                <PageTransition>
-                  <CakeCelebration isIOS={isIOS} />
-                </PageTransition>
+              isAccessible ? (
+                countdownFinished ? (
+                  <PageTransition>
+                    <CakeCelebration isIOS={isIOS} />
+                  </PageTransition>
+                ) : (
+                  <PageTransition>
+                    <BirthdayCountdown isIOS={isIOS} />
+                  </PageTransition>
+                )
               ) : (
-                <PageTransition>
-                  <BirthdayCountdown isIOS={isIOS} />
-                </PageTransition>
+                <Navigate to="/countdown" replace />
               )
             }
           />
+          <Route path="*" element={<Navigate to="/countdown" replace />} />
         </Routes>
       </div>
     </Router>
