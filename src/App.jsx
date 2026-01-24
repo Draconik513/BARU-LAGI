@@ -145,7 +145,7 @@ function App() {
 
     // Check if countdown is finished
     const checkCountdown = () => {
-      const targetDate = new Date("2026-01-12T00:00:00");
+      const targetDate = new Date("2025-02-18T00:00:00");
       const now = new Date();
       if (now >= targetDate) {
         setCountdownFinished(true);
@@ -154,7 +154,7 @@ function App() {
 
     // Check if pages are accessible (after Feb 18, 2026)
     const checkAccess = () => {
-      const accessDate = new Date("2025-01-01T00:00:00"); // Changed to past date for testing
+      const accessDate = new Date("2026-02-18T00:00:00");
       const now = new Date();
       if (now >= accessDate) {
         setIsAccessible(true);

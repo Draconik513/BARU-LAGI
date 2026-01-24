@@ -7,7 +7,7 @@ const Navigation = () => {
 
   useEffect(() => {
     const checkAccess = () => {
-      const accessDate = new Date('2025-01-01T00:00:00') // Changed to past date for testing
+      const accessDate = new Date('2026-02-18T00:00:00')
       const now = new Date()
       if (now >= accessDate) {
         setIsAccessible(true)
